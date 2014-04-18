@@ -10,7 +10,7 @@ This page contains ideas for features I want to implement in the extension
 
 Use **different colors for local variables and keywords**, than from variables and keywords in resource files
 
-**Go to definition **: if cursor is in a cell that contains a keyword, to be able to open up the file that it is implemented in. 
+**Go to definition**: if cursor is in a cell that contains a keyword, to be able to open up the file that it is implemented in. 
 
 Functions to **expand or shrink the cells in rows** - highlight several rows and click the function, and you get uniform column widths. A similar tool would shrink each column in each row to its smallest size
 
