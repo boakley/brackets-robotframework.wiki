@@ -2,7 +2,7 @@ This page contains ideas for features I want to implement in the extension
 
 **Quick Edit for [Documentation]**: opens up a plain text editor window; when you click save it auto-formats the text into robot syntax, wrapping at 80 characters per line and inserting appropriate continuation markup
 
-**Quick Docs for keywords**: will need to either have a program we can exec, or leverage libdoc. Or both. 
+**Quick Docs for keywords**: Work is progressing. It will rely on the [robot framework hub](https://github.com/boakley/robotframework-hub/wiki).  
 
 **linting**: some sort of javascript-based linting would be nice. Or, write a lint tool and exec it. The lint tool would need to be able to get line number information, which means we can't use existing tools that use the built-in robot parser
 
