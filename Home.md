@@ -2,7 +2,8 @@ The robot framework extension for brackets provides support for editing
 [robot framework](http://www.robotframework.org) test cases in the pipe-separated, plain text format. 
 
 <a href="https://github.com/boakley/brackets-robotframework/wiki/Screenshots">
-<img src="https://raw.githubusercontent.com/wiki/boakley/brackets-robotframework/images/editor-with-quickdoc_thumbnail.jpg"></img></a>
+<img src="https://raw.githubusercontent.com/wiki/boakley/brackets-robotframework/images/editor_thumbnail.png"></img>
+<img src="https://raw.githubusercontent.com/wiki/boakley/brackets-robotframework/images/editor-with-quickdoc_thumbnail.png"></img></a>
 
 
 This is a very early version of the plugin, but it already supports the following features:
