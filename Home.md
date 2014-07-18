@@ -37,6 +37,3 @@ This is an experimental feature. The goal is to be able to make editing more eff
 by letting you press tab rather than space-pipe-space, and to intelligently insert the
 appropriate number of pipes and spaces based on context.
 
-Screenshot
-==========
-![screenshot](https://raw.githubusercontent.com/boakley/brackets-robotframework/master/images/robot-mode.png)
