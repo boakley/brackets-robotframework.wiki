@@ -14,10 +14,15 @@ This is a very early version of the plugin, but it already supports the followin
 - Code completion (if robotframework-hub is running)
 - Quickdocs for keywords (if robotframework-hub is running)
 
-For code completion and quickdocs you need to install and run 
-the robotframework hub. see <https://github.com/boakley/robotframework-hub>
 
-Usage:
+## Installation
+
+To install the extension, open up the brackets extension manager and search for "robotframework". Click on the install button.  
+
+To take advantage of code folding you'll need to install the code folding plugin. For code completion and quickdocs you need to install and run the robotframework hub. see <https://github.com/boakley/robotframework-hub>
+
+
+## Usage
 
 In addition to syntax highllighting, this extension currently overrides the default
 behavior of the Tab key. Instead of indenting a line of code, it will attempt to insert
