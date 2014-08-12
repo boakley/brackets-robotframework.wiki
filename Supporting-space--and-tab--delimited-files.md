@@ -18,7 +18,7 @@ The next step would be to set this state variable every time we are at the begin
 
     token: function(stream, state) {
         if (stream.sol()) {
-            if (stream.match(/\t.*$/, false) {
+            if (stream.match(/\t.*$/, false)) {
                 state.separator = "tabs"
             } else if (stream.peek() === "|") {
                 state.separator = "pipes"
@@ -34,5 +34,7 @@ I don't know if that's precisely right -- the regex for searching for tabs on th
 Once that's done, the next step is to modify the `isSeparator` function to take the state into consideration when deciding if the next token is a separator. 
 
 That might be almost all there is to getting the syntax highlighting to work. However, I know there are other places such as `on_tab`, `rangeFinder` and `auto_indent` that assume pipes for separators. Like `isSeparator`, these other functions need to be modified to look at the state before doing whatever it is they do. Perhaps they can be generalized, or perhaps there needs to be separate functions for each mode. 
+
+There also has to be some fiddling around with counting columns. In space and tab-separated, the first column starts at the first character, for pipe-separated the first column starts after the first pipe and space. 
 
 
