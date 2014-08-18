@@ -6,7 +6,7 @@ More improvements to code hinting, and a new shortcut:
 * **Code hints now automatically pop up** in certain circumstances, rather than always requiring that you press control-space (for example, type *t at the start of a line to get a list of headings)
 * **Code hints is now dynamic**, changing as you type additional characters
 * **New shortcut "vv"** to automatically insert `${}`, move the cursor inside the curly braces, and open the code hints menu with a list of all variables used in the current file.
-* Code hinting now picks up local keywords (keywords defined in the same file as test cases)
+* **Code hinting now picks up local keywords** (keywords defined in the same file as test cases)
 
 # 0.9.4
 
