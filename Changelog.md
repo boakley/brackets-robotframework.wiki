@@ -1,3 +1,8 @@
+# 0.9.6
+
+* fixed a critical bug that caused brackets to lock up if you had a variable at the end of a line and then tried to delete the }
+
+
 # 0.9.5
 
 More improvements to code hinting, and a new shortcut:
