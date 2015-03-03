@@ -1,28 +1,56 @@
-# 0.9.6
+## 1.1.4 - 2015-03-03
+minor bug fix 
 
-* fixed a critical bug that caused brackets to lock up if you had a variable at the end of a line and then tried to delete the }
+### Fixed
+* fixed deprecation warnings in brackets 1.2:
+  "Deprecated: Do not use $().on/off() on Brackets modules and model"
+
+## 1.1.3 - 2015-02-05
+
+### Added
+
+* dialog for setting preferences
+* integration with robotframework-lint
+* triple-click select everything in a cell, or an entire variable
+* added experimental "Find Definition" command for finding where a
+  keyword is defined
+	
+### Fixed
+* removed use of deprecated brackets API functions
+* #9 - Add support for "Find Definition"
+
+## 1.0.0 - 2014-09-09
+
+Version 1.0.0 brings some major new functionality: search keywords
+from within the editor, and run tests from within the editor.
+
+### Added
+
+* Robot menu in the menubar
+* Ability to search keywords within the editor [1]
+* Ability to run test cases from within the editor
+
+1: Requires that you are running [robot framework hub]
+   (https://github.com/boakley/robotframework-hub/wiki)
+
+### Fixed
+* console log messages when trying to find the last
+  collapsible region on a page
+* #22: quickdocs hard to read in some dark themes
+* #21: code hints shouldn't append pipe if hinting in middle of a line
+* #20: quickdocs should work when in cell after keyword
+* #17: quickdocs needs to "unlist" arguments
+* #14: code folding broken for test cases that don't begin with a-z
+
+## 0.9.5 - 2014-08-18
+* improved code hints
+* Added 'vv' as a shortcut for inserting ${}
+* Keyword hints for local keywords
+
+## 0.9.4 - 2014-08-03
+* Syntax highlighting for argument files (.args extension)
+* improved code hints
+
+### Added
 
 
-# 0.9.5
-
-More improvements to code hinting, and a new shortcut:
-
-* **Code hints now has basic support for variables** -- it will list all variables used in the current file.
-* **Code hints now automatically pop up** in certain circumstances, rather than always requiring that you press control-space (for example, type *t at the start of a line to get a list of headings)
-* **Code hints is now dynamic**, changing as you type additional characters
-* **New shortcut "vv"** to automatically insert `${}`, move the cursor inside the curly braces, and open the code hints menu with a list of all variables used in the current file.
-* **Code hinting now picks up local keywords** (keywords defined in the same file as test cases)
-
-# 0.9.4
-
-* This extension now includes **syntax highlighting for robot framework argument files** (with the .args extension). 
-* **Hinting has been improved**
-
-## Bugs fixed:
-- #13, hinting on metadata
-- #12, hinting on table headings
-- #7,hinting in settings table
-
-# 0.9.3
-
-* **Quickdocs for keywords**. If you are running the [robotframework hub](https://github.com/boakley/robotframework-hub/wiki) you can get in-line keyword documentation. 
