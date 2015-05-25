@@ -11,10 +11,9 @@ This is a very early version of the plugin, but it already supports the followin
 - Syntax highlighting
 - Code folding 
 - Special handling of the \<tab\> key
-- Integration with [robotframework-lint](https://github.com/boakley/robotframework-lint)
+- [[Integration with robotframework-lint]]
 - Integration with [robotframeowork-hub](https://github.com/boakley/robotframework-hub)
 - Code completion if robotframework-hub is running
-- Static analysis (linting) if robotframework-lint is installed
 - [[Inline keyword documentation]] (Quickdocs) 
 - [[Browsing keywords]] (if robotframework-hub is running)
 - [[Running tests]]
