@@ -1,12 +1,11 @@
 The robot framework extension for brackets provides support for editing 
-[robot framework](http://www.robotframework.org) test cases in the plain text format (both pipe-separated and space-separated)
+[robot framework](http://www.robotframework.org) test cases in the plain text format (both pipe-separated and space-separated). Support for space-separated format was first made available in version 1.2.0. 
 
 <a href="https://github.com/boakley/brackets-robotframework/wiki/Screenshots">
 <img src="https://raw.githubusercontent.com/wiki/boakley/brackets-robotframework/images/editor_thumbnail.png"></img>
 <img src="https://raw.githubusercontent.com/wiki/boakley/brackets-robotframework/images/editor-with-quickdoc_thumbnail.png"></img></a>
 
-
-This is a very early version of the plugin, but it already supports the following features:
+This extension supports the following features:
 
 - Syntax highlighting
 - Code folding 
@@ -20,9 +19,9 @@ This is a very early version of the plugin, but it already supports the followin
 
 ## Installation
 
-To install the extension, open up the brackets extension manager and search for "robotframework". Click on the install button.  
+To install the extension, open up the brackets extension manager and search for "robot framework mode". Click on the install button.  
 
-To take advantage of code folding you'll need to install the code folding plugin. For code completion and quickdocs you need to install and run the robotframework hub. see <https://github.com/boakley/robotframework-hub>
+For code completion and quickdocs you need to install and run the robotframework hub. see <https://github.com/boakley/robotframework-hub>
 
 
 ## Usage
