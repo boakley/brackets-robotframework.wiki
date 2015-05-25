@@ -12,7 +12,7 @@ This is a very early version of the plugin, but it already supports the followin
 - Code folding 
 - Special handling of the \<tab\> key
 - [[Integration with robotframework-lint]]
-- [[Integration with robotframeowork-hub]]
+- [[Integration with robotframework-hub]]
 - Code completion if robotframework-hub is running
 - [[Inline keyword documentation]] (Quickdocs) 
 - [[Browsing keywords]] (if robotframework-hub is running)
